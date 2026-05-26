@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Sharma | Contact</title>
+  <meta name="description" content="Get in touch with Dhruv Sharma through an accessible and keyboard-friendly contact page." />
+  <meta property="og:title" content="Dhruv Sharma | Contact" />
+  <meta property="og:description" content="Accessible contact form and direct connection options for collaboration." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/portfolio-preview.svg" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=boska@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="home.html" aria-label="Dhruv Sharma portfolio home">
+        <svg viewBox="0 0 64 64" aria-hidden="true" role="img">
+          <rect x="6" y="6" width="52" height="52" rx="16" class="logo-frame"></rect>
+          <path d="M21 18h12c8.284 0 15 6.716 15 15s-6.716 15-15 15H21z" class="logo-fill"></path>
+          <path d="M26 25h7.5c4.142 0 7.5 3.358 7.5 7.5S37.642 40 33.5 40H26z" class="logo-cut"></path>
+        </svg>
+        <span>Dhruv Sharma</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Open navigation menu</span>
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu" role="list">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme"><span aria-hidden="true">◐</span></button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section page-hero">
+      <div class="container narrow reveal">
+        <p class="eyebrow">Contact</p>
+        <h1>Let’s build a responsive and accessible web experience together.</h1>
+        <p class="lead">This contact form is fully labeled, keyboard-friendly, and styled to remain usable across light and dark themes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <article class="info-card reveal">
+          <h2>Reach out directly</h2>
+          <p>Email: <a class="text-link" href="mailto:dhruv@example.com">dhruv@example.com</a></p>
+          <p>LinkedIn: <a class="text-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com/in/dhruvsharma</a></p>
+          <p>Location: Ghaziabad, India</p>
+        </article>
+        <form class="contact-form reveal" action="#" method="post" aria-label="Contact form">
+          <div class="form-group">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="topic">Project type</label>
+            <select id="topic" name="topic" required>
+              <option value="">Select an option</option>
+              <option>Portfolio Website</option>
+              <option>Landing Page</option>
+              <option>Frontend Collaboration</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about your idea" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Accessible contact page.</p>
+      <a href="projects.html">See projects</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>

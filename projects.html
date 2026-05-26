@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruv Sharma | Projects</title>
+  <meta name="description" content="Explore responsive front-end projects by Dhruv Sharma, including accessibility-first websites and design system implementations." />
+  <meta property="og:title" content="Dhruv Sharma | Projects" />
+  <meta property="og:description" content="Selected projects featuring Grid, Flexbox, WCAG accessibility, and dark mode design systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/portfolio-preview.svg" />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=boska@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="home.html" aria-label="Dhruv Sharma portfolio home">
+        <svg viewBox="0 0 64 64" aria-hidden="true" role="img">
+          <rect x="6" y="6" width="52" height="52" rx="16" class="logo-frame"></rect>
+          <path d="M21 18h12c8.284 0 15 6.716 15 15s-6.716 15-15 15H21z" class="logo-fill"></path>
+          <path d="M26 25h7.5c4.142 0 7.5 3.358 7.5 7.5S37.642 40 33.5 40H26z" class="logo-cut"></path>
+        </svg>
+        <span>Dhruv Sharma</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Open navigation menu</span>
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu" role="list">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme"><span aria-hidden="true">◐</span></button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section page-hero">
+      <div class="container narrow reveal">
+        <p class="eyebrow">Featured work</p>
+        <h1>Selected projects built with accessibility and responsive systems in mind.</h1>
+        <p class="lead">These portfolio samples highlight layout design, semantic structure, component styling, and adaptable visual systems.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container project-grid">
+        <article class="project-card reveal project-card-large">
+          <div class="project-visual gradient-one" aria-hidden="true"></div>
+          <div class="project-content">
+            <p class="meta">Case Study 01</p>
+            <h2>Accessible Portfolio System</h2>
+            <p>A multi-page website designed with landmarks, keyboard-friendly navigation, and high-contrast interface components.</p>
+            <ul role="list" class="project-tags">
+              <li>HTML5</li><li>Accessibility</li><li>SEO</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual gradient-two" aria-hidden="true"></div>
+          <div class="project-content">
+            <p class="meta">Case Study 02</p>
+            <h2>Responsive Landing Page</h2>
+            <p>Built with CSS Grid, flexible media queries, and reusable utility classes for fast adaptation across devices.</p>
+            <ul role="list" class="project-tags">
+              <li>CSS Grid</li><li>Media Queries</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual gradient-three" aria-hidden="true"></div>
+          <div class="project-content">
+            <p class="meta">Case Study 03</p>
+            <h2>Dark Mode UI Kit</h2>
+            <p>A token-based component library using CSS variables for typography, spacing, and color theme switching.</p>
+            <ul role="list" class="project-tags">
+              <li>CSS Variables</li><li>UI Design</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Project gallery page.</p>
+      <a href="home.html">Home</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
